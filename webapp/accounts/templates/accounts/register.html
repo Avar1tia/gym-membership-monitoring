@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Регистрация — Gym Monitor{% endblock %}
+
+{% block content %}
+<div class="auth-panel auth-panel-wide">
+    <div class="mb-4">
+        <h1>Регистрация</h1>
+        <p class="text-secondary mb-0">Создание личного кабинета клиента.</p>
+    </div>
+    <form method="post" class="auth-form">
+        {% csrf_token %}
+        {% for field in form %}
+            <div class="mb-3">
+                <label class="form-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+                {{ field }}
+                {% if field.help_text %}
+                    <div class="form-text">{{ field.help_text }}</div>
+                {% endif %}
+                {% for error in field.errors %}
+                    <div class="invalid-feedback d-block">{{ error }}</div>
+                {% endfor %}
+            </div>
+        {% endfor %}
+        <button class="btn btn-success w-100" type="submit">Создать аккаунт</button>
+    </form>
+</div>
+{% endblock %}

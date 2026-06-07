@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}Главная — Gym Monitor{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div>
+        <p class="text-uppercase text-success fw-semibold small mb-2">Спортивный зал</p>
+        <h1>Учет абонементов и посещений</h1>
+        <p class="text-secondary mb-0">Актуальная информация о членстве, визитах и уведомлениях.</p>
+    </div>
+    {% if user.is_authenticated %}
+        <a class="btn btn-success" href="{% url 'dashboard' %}">
+            <i class="bi bi-grid" aria-hidden="true"></i>
+            Открыть кабинет
+        </a>
+    {% else %}
+        <a class="btn btn-success" href="{% url 'login' %}">
+            <i class="bi bi-box-arrow-in-right" aria-hidden="true"></i>
+            Войти
+        </a>
+    {% endif %}
+</div>
+
+<div class="row g-3 mt-2">
+    <div class="col-md-4">
+        <div class="summary-card">
+            <i class="bi bi-person-badge summary-icon" aria-hidden="true"></i>
+            <h2>Абонемент</h2>
+            <p>Срок действия, статус и доступный остаток посещений.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="summary-card">
+            <i class="bi bi-calendar-check summary-icon" aria-hidden="true"></i>
+            <h2>Посещения</h2>
+            <p>История визитов с датой, временем и используемым абонементом.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="summary-card">
+            <i class="bi bi-bell summary-icon" aria-hidden="true"></i>
+            <h2>Уведомления</h2>
+            <p>Напоминания об окончании срока действия или лимита посещений.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

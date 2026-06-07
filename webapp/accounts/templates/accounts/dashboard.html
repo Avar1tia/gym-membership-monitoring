@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+
+{% block title %}Личный кабинет — Gym Monitor{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div>
+        <p class="text-uppercase text-success fw-semibold small mb-2">Личный кабинет</p>
+        <h1>{{ user.get_full_name|default:user.username }}</h1>
+        <p class="text-secondary mb-0">{{ user.email }}</p>
+    </div>
+    <a class="btn btn-outline-dark" href="{% url 'memberships:list' %}">Все абонементы</a>
+</div>
+
+<div class="row g-3 mt-2">
+    <div class="col-lg-7">
+        <section class="content-panel h-100">
+            <div class="section-heading">
+                <h2>Текущий абонемент</h2>
+                {% if active_membership %}
+                    <span class="badge text-bg-success">Активен</span>
+                {% endif %}
+            </div>
+            {% if active_membership %}
+                <div class="membership-name">{{ active_membership.membership_type.name }}</div>
+                <div class="row g-3 mt-1">
+                    <div class="col-sm-4">
+                        <span class="metric-label">До</span>
+                        <strong>{{ active_membership.end_date|date:"d.m.Y" }}</strong>
+                    </div>
+                    <div class="col-sm-4">
+                        <span class="metric-label">Осталось</span>
+                        <strong>{{ active_membership.visits_left }}</strong>
+                    </div>
+                    <div class="col-sm-4">
+                        <span class="metric-label">Всего визитов</span>
+                        <strong>{{ visit_count }}</strong>
+                    </div>
+                </div>
+            {% else %}
+                <div class="empty-state">Активный абонемент не найден.</div>
+            {% endif %}
+        </section>
+    </div>
+    <div class="col-lg-5">
+        <section class="content-panel h-100">
+            <div class="section-heading">
+                <h2>Новые уведомления</h2>
+                <a href="{% url 'notifications:list' %}">Все</a>
+            </div>
+            {% for notification in unread_notifications %}
+                <div class="list-row">
+                    <strong>{{ notification.title }}</strong>
+                    <span>{{ notification.created_at|date:"d.m.Y H:i" }}</span>
+                </div>
+            {% empty %}
+                <div class="empty-state">Новых уведомлений нет.</div>
+            {% endfor %}
+        </section>
+    </div>
+</div>
+
+<section class="content-panel mt-3">
+    <div class="section-heading">
+        <h2>Последние посещения</h2>
+        <a href="{% url 'visits:history' %}">История</a>
+    </div>
+    <div class="table-responsive">
+        <table class="table align-middle mb-0">
+            <thead>
+                <tr><th>Дата</th><th>Абонемент</th><th>Комментарий</th></tr>
+            </thead>
+            <tbody>
+                {% for visit in recent_visits %}
+                    <tr>
+                        <td>{{ visit.visit_time|date:"d.m.Y H:i" }}</td>
+                        <td>{{ visit.membership.membership_type.name }}</td>
+                        <td>{{ visit.comment|default:"—" }}</td>
+                    </tr>
+                {% empty %}
+                    <tr><td colspan="3" class="text-secondary">Посещений пока нет.</td></tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}
