@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }} — Gym Monitor{% endblock %}
+
+{% block content %}
+<section class="content-panel form-panel">
+    <h1>{{ page_title }}</h1>
+    <p class="mt-3">Удалить объект «{{ object }}»? Это действие нельзя отменить.</p>
+    <form method="post" class="d-flex gap-2">
+        {% csrf_token %}
+        <button class="btn btn-danger" type="submit">Удалить</button>
+        <a class="btn btn-outline-secondary" href="{% url 'memberships:list' %}">Отмена</a>
+    </form>
+</section>
+{% endblock %}

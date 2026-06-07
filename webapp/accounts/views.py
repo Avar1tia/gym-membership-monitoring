@@ -5,6 +5,7 @@ from django.shortcuts import redirect, render
 from django.utils import timezone
 
 from memberships.models import Membership
+from memberships.services import refresh_user_memberships
 from notifications.models import Notification
 from visits.models import Visit
 
@@ -34,8 +35,13 @@ def register(request):
 
 @login_required
 def dashboard(request):
-    memberships = Membership.objects.filter(user=request.user)
-    visits = Visit.objects.filter(user=request.user)
+    refresh_user_memberships(request.user)
+    memberships = Membership.objects.filter(user=request.user).select_related(
+        "membership_type"
+    )
+    visits = Visit.objects.filter(user=request.user).select_related(
+        "membership__membership_type"
+    )
     notifications = Notification.objects.filter(user=request.user)
 
     active_membership = memberships.filter(
@@ -49,5 +55,6 @@ def dashboard(request):
         "recent_visits": visits[:5],
         "unread_notifications": notifications.filter(is_read=False)[:5],
         "visit_count": visits.count(),
+        "profile": request.user.profile,
     }
     return render(request, "accounts/dashboard.html", context)

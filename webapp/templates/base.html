@@ -36,9 +36,21 @@
                         <li class="nav-item">
                             <a class="nav-link" href="{% url 'notifications:list' %}">Уведомления</a>
                         </li>
-                        {% if user.is_staff %}
-                            <li class="nav-item">
-                                <a class="nav-link" href="{% url 'admin:index' %}">Администрирование</a>
+                        {% if is_app_admin %}
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                   data-bs-toggle="dropdown" aria-expanded="false">
+                                    Управление
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="{% url 'memberships:create' %}">Новый абонемент</a></li>
+                                    <li><a class="dropdown-item" href="{% url 'memberships:type_list' %}">Типы абонементов</a></li>
+                                    <li><a class="dropdown-item" href="{% url 'visits:create' %}">Регистрация посещения</a></li>
+                                    {% if user.is_staff %}
+                                        <li><hr class="dropdown-divider"></li>
+                                        <li><a class="dropdown-item" href="{% url 'admin:index' %}">Django Admin</a></li>
+                                    {% endif %}
+                                </ul>
                             </li>
                         {% endif %}
                     </ul>
@@ -71,6 +83,12 @@
         {% endfor %}
         {% block content %}{% endblock %}
     </main>
+
+    <footer class="border-top bg-white mt-auto">
+        <div class="container py-3 small text-secondary">
+            Gym Monitor — учет абонементов и посещений
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>

@@ -3,6 +3,7 @@ from datetime import timedelta
 from django.contrib.auth.models import User
 from django.core.validators import MinValueValidator
 from django.db import models
+from django.utils import timezone
 
 
 class MembershipType(models.Model):
@@ -78,3 +79,24 @@ class Membership(models.Model):
 
     def __str__(self):
         return f"{self.user.username}: {self.membership_type.name}"
+
+    @property
+    def is_valid(self):
+        return (
+            self.status == self.Status.ACTIVE
+            and self.start_date <= timezone.localdate() <= self.end_date
+            and self.visits_left > 0
+        )
+
+    @property
+    def display_status(self):
+        today = timezone.localdate()
+        if self.end_date < today or self.visits_left <= 0:
+            return self.Status.EXPIRED
+        if self.status == self.Status.FROZEN:
+            return self.Status.FROZEN
+        return self.Status.ACTIVE if self.is_valid else self.Status.EXPIRED
+
+    @property
+    def display_status_label(self):
+        return dict(self.Status.choices)[self.display_status]

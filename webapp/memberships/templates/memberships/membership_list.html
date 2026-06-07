@@ -7,29 +7,78 @@
     <div>
         <p class="text-uppercase text-success fw-semibold small mb-2">Учет</p>
         <h1>Абонементы</h1>
+        <p class="text-secondary mb-0">
+            {% if can_manage %}Все абонементы клиентов{% else %}Ваши оформленные абонементы{% endif %}
+        </p>
     </div>
+    {% if can_manage %}
+        <a class="btn btn-success" href="{% url 'memberships:create' %}">
+            <i class="bi bi-plus-lg" aria-hidden="true"></i>
+            Новый абонемент
+        </a>
+    {% endif %}
 </div>
 
 <section class="content-panel mt-3">
+    <form class="row g-2 align-items-end mb-4" method="get">
+        <div class="col-sm-5 col-md-3">
+            <label class="form-label" for="status-filter">Статус</label>
+            <select class="form-select" id="status-filter" name="status">
+                <option value="">Все статусы</option>
+                {% for value, label in status_choices %}
+                    <option value="{{ value }}" {% if status_filter == value %}selected{% endif %}>{{ label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div class="col-auto">
+            <button class="btn btn-dark" type="submit">
+                <i class="bi bi-funnel" aria-hidden="true"></i>
+                Применить
+            </button>
+        </div>
+        {% if status_filter %}
+            <div class="col-auto"><a class="btn btn-outline-secondary" href="{% url 'memberships:list' %}">Сбросить</a></div>
+        {% endif %}
+    </form>
+
     <div class="table-responsive">
         <table class="table align-middle mb-0">
             <thead>
                 <tr>
-                    {% if user.is_staff %}<th>Клиент</th>{% endif %}
+                    {% if can_manage %}<th>Клиент</th>{% endif %}
                     <th>Тип</th><th>Период</th><th>Остаток</th><th>Статус</th>
+                    {% if can_manage %}<th class="text-end">Действия</th>{% endif %}
                 </tr>
             </thead>
             <tbody>
                 {% for membership in memberships %}
                     <tr>
-                        {% if user.is_staff %}<td>{{ membership.user.get_full_name|default:membership.user.username }}</td>{% endif %}
+                        {% if can_manage %}<td>{{ membership.user.get_full_name|default:membership.user.username }}</td>{% endif %}
                         <td>{{ membership.membership_type.name }}</td>
                         <td>{{ membership.start_date|date:"d.m.Y" }} — {{ membership.end_date|date:"d.m.Y" }}</td>
                         <td>{{ membership.visits_left }}</td>
-                        <td><span class="status status-{{ membership.status }}">{{ membership.get_status_display }}</span></td>
+                        <td>
+                            {% if membership.display_status == "active" %}
+                                <span class="badge text-bg-success">Активен</span>
+                            {% elif membership.display_status == "frozen" %}
+                                <span class="badge text-bg-warning">Заморожен</span>
+                            {% else %}
+                                <span class="badge text-bg-danger">Недействителен</span>
+                            {% endif %}
+                        </td>
+                        {% if can_manage %}
+                            <td class="text-end table-actions">
+                                <a class="btn btn-outline-secondary btn-sm" href="{% url 'memberships:update' membership.pk %}" title="Изменить">
+                                    <i class="bi bi-pencil" aria-hidden="true"></i>
+                                </a>
+                                <a class="btn btn-outline-danger btn-sm" href="{% url 'memberships:delete' membership.pk %}" title="Удалить">
+                                    <i class="bi bi-trash" aria-hidden="true"></i>
+                                </a>
+                            </td>
+                        {% endif %}
                     </tr>
                 {% empty %}
-                    <tr><td colspan="5" class="text-secondary">Абонементы не найдены.</td></tr>
+                    <tr><td colspan="6" class="text-secondary">Абонементы не найдены.</td></tr>
                 {% endfor %}
             </tbody>
         </table>

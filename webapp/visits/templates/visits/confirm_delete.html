@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Удаление посещения — Gym Monitor{% endblock %}
+
+{% block content %}
+<section class="content-panel form-panel">
+    <h1>Удаление посещения</h1>
+    <p class="mt-3">Удалить посещение «{{ object }}» и вернуть одно посещение в абонемент?</p>
+    <form method="post" class="d-flex gap-2">
+        {% csrf_token %}
+        <button class="btn btn-danger" type="submit">Удалить</button>
+        <a class="btn btn-outline-secondary" href="{% url 'visits:history' %}">Отмена</a>
+    </form>
+</section>
+{% endblock %}

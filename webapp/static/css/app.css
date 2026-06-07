@@ -9,7 +9,13 @@
 body {
     background: var(--app-bg);
     color: var(--app-text);
+    display: flex;
+    flex-direction: column;
     min-height: 100vh;
+}
+
+main {
+    flex: 1;
 }
 
 h1 {
@@ -112,6 +118,14 @@ h1 {
 
 .auth-panel-wide {
     max-width: 560px;
+}
+
+.form-panel {
+    max-width: 720px;
+}
+
+.table-actions {
+    white-space: nowrap;
 }
 
 .auth-form input {

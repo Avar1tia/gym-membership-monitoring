@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block title %}Типы абонементов — Gym Monitor{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div><h1>Типы абонементов</h1></div>
+    <a class="btn btn-success" href="{% url 'memberships:type_create' %}">
+        <i class="bi bi-plus-lg" aria-hidden="true"></i>
+        Новый тип
+    </a>
+</div>
+<section class="content-panel mt-3">
+    <div class="table-responsive">
+        <table class="table align-middle mb-0">
+            <thead><tr><th>Название</th><th>Дней</th><th>Посещений</th><th>Цена</th><th>Доступен</th><th></th></tr></thead>
+            <tbody>
+            {% for item in membership_types %}
+                <tr>
+                    <td>{{ item.name }}</td>
+                    <td>{{ item.duration_days }}</td>
+                    <td>{{ item.visit_limit }}</td>
+                    <td>{{ item.price }} ₽</td>
+                    <td>{% if item.is_active %}<span class="badge text-bg-success">Да</span>{% else %}<span class="badge text-bg-secondary">Нет</span>{% endif %}</td>
+                    <td class="text-end table-actions">
+                        <a class="btn btn-outline-secondary btn-sm" href="{% url 'memberships:type_update' item.pk %}" title="Изменить"><i class="bi bi-pencil"></i></a>
+                        <a class="btn btn-outline-danger btn-sm" href="{% url 'memberships:type_delete' item.pk %}" title="Удалить"><i class="bi bi-trash"></i></a>
+                    </td>
+                </tr>
+            {% empty %}
+                <tr><td colspan="6" class="text-secondary">Типы абонементов не созданы.</td></tr>
+            {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</section>
+{% endblock %}
