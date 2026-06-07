@@ -2,29 +2,37 @@
 \contentsline {section}{\MakeUppercase []{Введение}}{8}{section*.1}%
 \contentsline {section}{\MakeUppercase []{1 Анализ предметной области}}{9}{section*.2}%
 \contentsline {subsection}{\numberline {1.1}Обзор существующих программных продуктов для фитнес-клубов и учета абонементов}{9}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Анализ программных инструментов разработки веб-приложений}{9}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}Формулировка цели и задач работы}{10}{subsection.1.3}%
-\contentsline {section}{\MakeUppercase []{2 Проектирование веб-приложения}}{11}{section*.3}%
-\contentsline {subsection}{\numberline {2.1}Анализ целевой аудитории}{11}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Описание функциональности приложения}{11}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Диаграмма вариантов использования}{11}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}User Story}{11}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Проектирование модели данных}{11}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Разработка макетов страниц}{12}{subsection.2.6}%
-\contentsline {section}{\MakeUppercase []{3 Разработка веб-приложения}}{13}{section*.4}%
-\contentsline {subsection}{\numberline {3.1}Разработка базовой структуры приложения и верстка шаблонов страниц}{13}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Реализация аутентификации пользователей}{14}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Реализация CRUD-интерфейса}{14}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Реализация системы мониторинга абонементов}{14}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Разработка системы учета посещений}{15}{subsection.3.5}%
-\contentsline {subsection}{\numberline {3.6}Реализация уведомлений об окончании абонемента}{15}{subsection.3.6}%
-\contentsline {subsection}{\numberline {3.7}Тестирование приложения}{15}{subsection.3.7}%
-\contentsline {section}{\MakeUppercase []{4 Оформление итогов работы}}{16}{section*.5}%
-\contentsline {subsection}{\numberline {4.1}Создание Git-репозитория с кодом проекта}{16}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Деплой приложения на хостинг}{16}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Оформление отчета о проделанной работе}{16}{subsection.4.3}%
-\contentsline {section}{\MakeUppercase []{Заключение}}{17}{section*.6}%
-\contentsline {section}{\MakeUppercase []{Список использованных источников}}{18}{section*.7}%
+\contentsline {subsection}{\numberline {1.2}Анализ программных инструментов разработки веб-приложений}{12}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Формулировка цели и задач работы}{13}{subsection.1.3}%
+\contentsline {section}{\MakeUppercase []{2 Проектирование веб-приложения}}{15}{section*.4}%
+\contentsline {subsection}{\numberline {2.1}Анализ целевой аудитории}{15}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Описание функциональности приложения}{15}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Диаграмма вариантов использования}{15}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}User Story}{15}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Проектирование модели данных}{15}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Разработка макетов страниц}{16}{subsection.2.6}%
+\contentsline {section}{\MakeUppercase []{3 Разработка веб-приложения}}{17}{section*.5}%
+\contentsline {subsection}{\numberline {3.1}Разработка базовой структуры приложения и верстка шаблонов страниц}{17}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Реализация аутентификации пользователей}{18}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Реализация CRUD-интерфейса}{18}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Реализация системы мониторинга абонементов}{18}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Разработка системы учета посещений}{19}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Реализация уведомлений об окончании абонемента}{19}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Тестирование приложения}{19}{subsection.3.7}%
+\contentsline {section}{\MakeUppercase []{4 Оформление итогов работы}}{20}{section*.6}%
+\contentsline {subsection}{\numberline {4.1}Создание Git-репозитория с кодом проекта}{20}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Деплой приложения на хостинг}{20}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Оформление отчета о проделанной работе}{20}{subsection.4.3}%
+\contentsline {section}{\MakeUppercase []{Заключение}}{21}{section*.7}%
+\contentsline {section}{\MakeUppercase []{Список использованных источников}}{22}{section*.8}%
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
-\contentsline {section}{\MakeUppercase []{Приложение А}}{19}{section*.8}%
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\MakeUppercase []{Приложение А}}{23}{section*.9}%

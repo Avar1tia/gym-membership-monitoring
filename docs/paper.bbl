@@ -1,4 +1,4 @@
-\begin{thebibliography}{1}
+\begin{thebibliography}{10}
 \def\selectlanguageifdefined#1{
 \expandafter\ifx\csname date#1\endcsname\relax
 \else\selectlanguage{#1}\fi}
@@ -7,6 +7,39 @@
 \providecommand*{\BibUrl}[1]{\url{#1}}
 \providecommand{\BibAnnote}[1]{}
 \providecommand*{\BibEmph}[1]{#1}
+
+\bibitem{fitness1c}
+\selectlanguageifdefined{russian}
+1С:Фитнес клуб: программа для
+  автоматизации, управления и учета
+  [{Электронный ресурс}]. "---
+\newblock [{Б.\ м.}~: {б.\ и.}]. "---
+\newblock URL: \BibUrl{https://www.fitness1c.ru/} ({дата
+  обращения}: 07.06.2026).
+
+\bibitem{yclients_fitness}
+\selectlanguageifdefined{russian}
+YCLIENTS: CRM для фитнес-клуба и спортивного зала
+  [{Электронный ресурс}]. "---
+\newblock [{Б.\ м.}~: {б.\ и.}]. "---
+\newblock URL: \BibUrl{https://www.yclients.com/fitness} ({дата
+  обращения}: 07.06.2026).
+
+\bibitem{fitbase}
+\selectlanguageifdefined{russian}
+FitBase: CRM-система для фитнес-клубов и студий
+  [{Электронный ресурс}]. "---
+\newblock [{Б.\ м.}~: {б.\ и.}]. "---
+\newblock URL: \BibUrl{https://fitbase.io/} ({дата обращения}:
+  07.06.2026).
+
+\bibitem{mobifitness}
+\selectlanguageifdefined{russian}
+Mobifitness: программа для управления
+  фитнес-клубом [{Электронный ресурс}]. "---
+\newblock [{Б.\ м.}~: {б.\ и.}]. "---
+\newblock URL: \BibUrl{https://mobifitness.ru/} ({дата обращения}:
+  07.06.2026).
 
 \bibitem{django_docs}
 \selectlanguageifdefined{english}

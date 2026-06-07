@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.7)  7 JUN 2026 20:40
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.7)  7 JUN 2026 20:44
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2304,14 +2304,8 @@ Underfull \hbox (badness 10000) in paragraph at lines 6--6
 -тов для
  []
 
-
-Underfull \hbox (badness 10000) in paragraph at lines 13--13
-|[]\T2A/Tempora-TLF/b/n/14.4 (+20) Анализ про-грамм-ных ин-стру-мен-тов раз-ра-
-бот-ки
- []
-
 LaTeX Font Info:    Trying to load font information for TS1+Tempora-TLF on inpu
-t line 30.
+t line 29.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tempora\ts1temp
 ora-tlf.fd
@@ -2319,16 +2313,145 @@ File: TS1Tempora-TLF.fd 2016/02/02 (autoinst) Font definitions for TS1/Tempora-
 TLF.
 )
 LaTeX Font Info:    Font shape `TS1/Tempora-TLF/m/n' will be
-(Font)              scaled to size 14.4pt on input line 30.
+(Font)              scaled to size 14.4pt on input line 29.
  [9
 
 
 
 {C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tempora/t
-mp_ac5xuc.enc}]) [10]
+mp_ac5xuc.enc}] [10]
+LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
+(Font)              scaled to size 10.0pt on input line 89.
+
+Underfull \hbox (badness 5431) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Клиентская ба-за
+ []
+
+
+Underfull \hbox (badness 3088) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Клиентская ба-за,
+ []
+
+
+Underfull \hbox (badness 2941) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Учетная си-сте-ма
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) со встро-ен-ной
+ []
+
+
+Underfull \hbox (badness 1072) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Продажа, про-дле-
+ []
+
+
+Underfull \hbox (badness 1019) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Абонементы, сер-
+ []
+
+
+Underfull \hbox (badness 1783) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) сро-ки и остат-ки
+ []
+
+
+Underfull \hbox (badness 1769) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) и ин-те-гра-ция со
+ []
+
+
+Underfull \hbox (badness 1052) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) те, брас-ле-ту или
+ []
+
+
+Underfull \hbox (badness 2961) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) История ви-зи-тов
+ []
+
+
+Underfull \hbox (badness 5847) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Клиентский пор-
+ []
+
+
+Underfull \hbox (badness 1067) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) тал и мо-биль-ное
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Напоминания и
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) кли-ент-ские уве-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Push, WhatsApp,
+ []
+
+
+Underfull \hbox (badness 7362) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Сложность внед-ре-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Средняя: об-лач-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) ный сер-вис с
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) на-строй-кой про-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Пригодность для
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Подходит при
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) необ-хо-ди-мо-сти
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+[]|\T2A/Tempora-TLF/m/n/10 (+20) Подходит при
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
+\T2A/Tempora-TLF/m/n/10 (+20) необ-хо-ди-мо-сти
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 152--152
+|[]\T2A/Tempora-TLF/b/n/14.4 (+20) Анализ про-грамм-ных ин-стру-мен-тов раз-ра-
+бот-ки
+ []
+
+[11] [12] [13]) [14]
 \openout2 = `chapter2.aux'.
 
- (chapter2.tex [11
+ (chapter2.tex [15
 
 
 
@@ -2344,7 +2467,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T2A).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-) [12]
+) [16]
 \openout2 = `chapter3.aux'.
 
  (chapter3.tex
@@ -2355,42 +2478,36 @@ Underfull \hbox (badness 2617) in paragraph at lines 6--6
 
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 16.
-LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
-(Font)              scaled to size 10.0pt on input line 17.
-[13
+[17
 
 
 
-] [14]) [15]
+] [18]) [19]
 \openout2 = `chapter4.aux'.
 
- (chapter4.tex) [16
+ (chapter4.tex) [20
 
 
 
 ]
 \openout2 = `conclusion.aux'.
 
- (conclusion.tex) [17
+ (conclusion.tex) [21
 
 
 
-] (paper.bbl) [18
+] (paper.bbl) [22
 
 
 ]
 \openout2 = `appendix.aux'.
 
 
-(appendix.tex) [19
+(appendix.tex) [23
 
 ]
 
 Package caption Warning: Unused \captionsetup[figure] on input line 124.
-See the caption package documentation for explanation.
-
-
-Package caption Warning: Unused \captionsetup[table] on input line 135.
 See the caption package documentation for explanation.
 
 
@@ -2404,14 +2521,14 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `paper.out' has not changed.
-(rerunfilecheck)             Checksum: 82DB078CCF4FB0AE44F23BD7232ECC7B;8426.
+(rerunfilecheck)             Checksum: D60331097117DC519881DA44F822A986;8426.
  ) 
 Here is how much of TeX's memory you used:
- 24678 strings out of 467871
- 409107 string characters out of 5414505
- 882522 words of memory out of 5000000
- 52932 multiletter control sequences out of 15000+600000
- 670561 words of font info for 129 fonts, out of 8000000 for 9000
+ 24752 strings out of 467871
+ 410672 string characters out of 5414505
+ 882781 words of memory out of 5000000
+ 52957 multiletter control sequences out of 15000+600000
+ 677873 words of font info for 152 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  90i,17n,131p,1004b,2277s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\Administrator\AppData\Local\MiKTeX\fonts/pk/ljfour/lh/lh-t2a/dpi60
@@ -2419,9 +2536,9 @@ Here is how much of TeX's memory you used:
 lh-t2a/dpi600\latt1440.pk><C:/Users/Administrator/AppData/Local/Programs/MiKTeX
 /fonts/type1/public/tempora/Tempora-Bold.pfb><C:/Users/Administrator/AppData/Lo
 cal/Programs/MiKTeX/fonts/type1/public/tempora/Tempora-Regular.pfb>
-Output written on paper.pdf (19 pages, 172606 bytes).
+Output written on paper.pdf (23 pages, 187450 bytes).
 PDF statistics:
- 383 PDF objects out of 1000 (max. 8388607)
- 69 named destinations out of 1000 (max. 500000)
- 27378 words of extra memory for PDF output out of 29859 (max. 10000000)
+ 412 PDF objects out of 1000 (max. 8388607)
+ 78 named destinations out of 1000 (max. 500000)
+ 29938 words of extra memory for PDF output out of 35830 (max. 10000000)
 
