@@ -1,0 +1,53 @@
+\begin{thebibliography}{1}
+\def\selectlanguageifdefined#1{
+\expandafter\ifx\csname date#1\endcsname\relax
+\else\selectlanguage{#1}\fi}
+\providecommand*{\href}[2]{{\small #2}}
+\providecommand*{\url}[1]{{\small #1}}
+\providecommand*{\BibUrl}[1]{\url{#1}}
+\providecommand{\BibAnnote}[1]{}
+\providecommand*{\BibEmph}[1]{#1}
+
+\bibitem{gost_report}
+\selectlanguageifdefined{russian}
+ГОСТ 7.32-2017. Отчет о
+  научно-исследовательской работе.
+  Структура и правила оформления [{Текст}].
+  "---
+\newblock 2017.
+
+\bibitem{mdn_web_docs}
+\selectlanguageifdefined{russian}
+MDN Web Docs [{Электронный ресурс}]. "---
+\newblock [{Б.\ м.}~: {б.\ и.}]. "---
+\newblock URL: \BibUrl{https://developer.mozilla.org/} ({дата
+  обращения}: 07.06.2026).
+
+\bibitem{owasp_asvs}
+\selectlanguageifdefined{english}
+OWASP Application Security Verification Standard [Electronic resource]. "---
+\newblock [S.\ l.~: s.\ n.]. "---
+\newblock URL:
+  \BibUrl{https://owasp.org/www-project-application-security-verification-standard/}
+  (online; accessed: 07.06.2026).
+
+\bibitem{postgresql_docs}
+\selectlanguageifdefined{english}
+PostgreSQL Documentation [Electronic resource]. "---
+\newblock [S.\ l.~: s.\ n.]. "---
+\newblock URL: \BibUrl{https://www.postgresql.org/docs/} (online; accessed:
+  07.06.2026).
+
+\bibitem{react_docs}
+\selectlanguageifdefined{english}
+React Documentation [Electronic resource]. "---
+\newblock [S.\ l.~: s.\ n.]. "---
+\newblock URL: \BibUrl{https://react.dev/} (online; accessed: 07.06.2026).
+
+\bibitem{git_docs}
+\selectlanguageifdefined{english}
+Git Documentation [Electronic resource]. "---
+\newblock [S.\ l.~: s.\ n.]. "---
+\newblock URL: \BibUrl{https://git-scm.com/doc} (online; accessed: 07.06.2026).
+
+\end{thebibliography}
