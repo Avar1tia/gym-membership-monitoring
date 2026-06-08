@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.7)  7 JUN 2026 22:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.7)  8 JUN 2026 10:55
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1978,7 +1978,7 @@ Package: listings 2025/11/14 1.11b (Carsten Heinz)
     so I'm assuming it got fixed.
 )
 LaTeX Font Info:    Trying to load font information for T1+Tempora-TLF on input
- line 17.
+ line 25.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/tempora\t1tempo
 ra-tlf.fd
@@ -1986,7 +1986,7 @@ File: T1Tempora-TLF.fd 2016/02/02 (autoinst) Font definitions for T1/Tempora-TL
 F.
 )
 LaTeX Font Info:    Font shape `T1/Tempora-TLF/m/n' will be
-(Font)              scaled to size 14.4pt on input line 17.
+(Font)              scaled to size 14.4pt on input line 25.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3bac
 kend-pdftex.def
@@ -2008,63 +2008,63 @@ Package babel Info: 'russian' activates 'russian' shorthands.
 (chapter4.aux) (conclusion.aux) (appendix.aux))
 \openout1 = `paper.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for OT2/cmr/m/n on input line 17.
-LaTeX Font Info:    Trying to load font information for OT2+cmr on input line 1
-7.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for T2A/cmr/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for OT2/cmr/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for OT2+cmr on input line 2
+5.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/cyrillic\ot2cmr
 .fd
 File: ot2cmr.fd 2001/08/11 v3.2c Computer Modern Cyrillic font definitions
 )
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for T2C/cmr/m/n on input line 17.
-LaTeX Font Info:    Trying to load font information for T2C+cmr on input line 1
-7.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for T2C/cmr/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for T2C+cmr on input line 2
+5.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/cyrillic\t2ccmr
 .fd
 File: t2ccmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
 )
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for T2B/cmr/m/n on input line 17.
-LaTeX Font Info:    Trying to load font information for T2B+cmr on input line 1
-7.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for T2B/cmr/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for T2B+cmr on input line 2
+5.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/cyrillic\t2bcmr
 .fd
 File: t2bcmr.fd 2001/08/11 v1.0a Computer Modern Cyrillic font definitions
 )
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 17.
-LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 1
-7.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for LGR/cmr/m/n on input line 25.
+LaTeX Font Info:    Trying to load font information for LGR+cmr on input line 2
+5.
 
 (C:\Users\Administrator\AppData\Local\Programs\MiKTeX\tex/latex/cbfonts-fd\lgrc
 mr.fd
 File: lgrcmr.fd 2017/07/29 v1.2 Greek European Computer Regular
 )
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 17.
-LaTeX Font Info:    ... okay on input line 17.
-LaTeX Info: Redefining \th on input line 17.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 25.
+LaTeX Font Info:    ... okay on input line 25.
+LaTeX Info: Redefining \th on input line 25.
 \c@mv@tabular=\count348
 \c@mv@boldtabular=\count349
 
@@ -2093,13 +2093,13 @@ Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 df-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
-LaTeX Info: Redefining \microtypecontext on input line 17.
-Package microtype Info: Applying patch `item' on input line 17.
-Package microtype Info: Applying patch `toc' on input line 17.
-Package microtype Info: Applying patch `eqnum' on input line 17.
-Package microtype Info: Applying patch `footnote' on input line 17.
-Package microtype Info: Applying patch `verbatim' on input line 17.
-LaTeX Info: Redefining \microtypesetup on input line 17.
+LaTeX Info: Redefining \microtypecontext on input line 25.
+Package microtype Info: Applying patch `item' on input line 25.
+Package microtype Info: Applying patch `toc' on input line 25.
+Package microtype Info: Applying patch `eqnum' on input line 25.
+Package microtype Info: Applying patch `footnote' on input line 25.
+Package microtype Info: Applying patch `verbatim' on input line 25.
+LaTeX Info: Redefining \microtypesetup on input line 25.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -2154,7 +2154,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring OFF on input line 17.
+Package hyperref Info: Link coloring OFF on input line 25.
 (paper.out) (paper.out)
 \@outlinefile=\write3
 \openout3 = `paper.out'.
@@ -2222,28 +2222,28 @@ pora.enc}])
 <task.pdf, id=118, 597.50829pt x 845.0471pt>
 File: task.pdf Graphic file (type pdf)
 <use task.pdf>
-Package pdftex.def Info: task.pdf  used on input line 23.
+Package pdftex.def Info: task.pdf  used on input line 31.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
 <task.pdf, id=120, page=1, 597.50829pt x 845.0471pt>
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 23.
+Package pdftex.def Info: task.pdf , page1 used on input line 31.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 23.
+Package pdftex.def Info: task.pdf , page1 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 23.
+Package pdftex.def Info: task.pdf , page1 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 23.
+Package pdftex.def Info: task.pdf , page1 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 23.
+Package pdftex.def Info: task.pdf , page1 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
  [2
 
@@ -2253,15 +2253,15 @@ Package pdftex.def Info: task.pdf , page1 used on input line 23.
 <task.pdf, id=138, page=2, 597.50829pt x 845.0471pt>
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 2>
-Package pdftex.def Info: task.pdf , page2 used on input line 23.
+Package pdftex.def Info: task.pdf , page2 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 2>
-Package pdftex.def Info: task.pdf , page2 used on input line 23.
+Package pdftex.def Info: task.pdf , page2 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 2>
-Package pdftex.def Info: task.pdf , page2 used on input line 23.
+Package pdftex.def Info: task.pdf , page2 used on input line 31.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
  [3
 
@@ -2274,10 +2274,10 @@ Package pdftex.def Info: task.pdf , page2 used on input line 23.
 
  [5
 
-] [6]
+]
 \openout2 = `intro.aux'.
 
- (intro.tex) [7
+ (intro.tex) [6
 
 ]
 \openout2 = `chapter1.aux'.
@@ -2298,12 +2298,12 @@ TLF.
 )
 LaTeX Font Info:    Font shape `TS1/Tempora-TLF/m/n' will be
 (Font)              scaled to size 14.4pt on input line 29.
- [8
+ [7
 
 
 
 {C:/Users/Administrator/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/tempora/t
-mp_ac5xuc.enc}] [9]
+mp_ac5xuc.enc}] [8]
 LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
 (Font)              scaled to size 10.0pt on input line 89.
 
@@ -2432,13 +2432,13 @@ Underfull \hbox (badness 10000) in paragraph at lines 152--152
 бот-ки
  []
 
-[10] [11] [12]) [13]
+[9] [10] [11]) [12]
 \openout2 = `chapter2.aux'.
 
  (chapter2.tex
 LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
 (Font)              scaled to size 11.0pt on input line 42.
- [14
+ [13
 
 
 
@@ -2454,13 +2454,13 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `cmtt' (encoding: T2A).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
- [15] [16]
-<images/use_case_diagram.png, id=250, 1806.75pt x 1124.2pt>
+ [14] [15]
+<images/use_case_diagram.png, id=246, 1806.75pt x 1124.2pt>
 File: images/use_case_diagram.png Graphic file (type png)
 <use images/use_case_diagram.png>
 Package pdftex.def Info: images/use_case_diagram.png  used on input line 146.
 (pdftex.def)             Requested size: 413.13632pt x 257.05103pt.
- [17 <./images/use_case_diagram.png (PNG copy)>] [18]
+ [16 <./images/use_case_diagram.png (PNG copy)>] [17]
 LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
 (Font)              scaled to size 10.5pt on input line 212.
 
@@ -2478,20 +2478,20 @@ Underfull \hbox (badness 10000) in paragraph at lines 242--242
 []|\T2A/Tempora-TLF/m/n/10.5 (+20) user, membership, visit_time,
  []
 
-[19]
-<../screenshots/04_dashboard.png, id=271, 920.68968pt x 397.485pt>
+[18]
+<../screenshots/04_dashboard.png, id=266, 920.68968pt x 397.485pt>
 File: ../screenshots/04_dashboard.png Graphic file (type png)
 <use ../screenshots/04_dashboard.png>
 Package pdftex.def Info: ../screenshots/04_dashboard.png  used on input line 28
 1.
 (pdftex.def)             Requested size: 469.47049pt x 202.68434pt.
-<../screenshots/05_memberships.png, id=274, 916.92563pt x 274.77657pt>
+<../screenshots/05_memberships.png, id=269, 916.92563pt x 274.77657pt>
 File: ../screenshots/05_memberships.png Graphic file (type png)
 <use ../screenshots/05_memberships.png>
 Package pdftex.def Info: ../screenshots/05_memberships.png  used on input line 
 293.
 (pdftex.def)             Requested size: 469.47049pt x 140.68762pt.
- [20 <../screenshots/04_dashboard.png>]) [21 <../screenshots/05_memberships.png
+ [19 <../screenshots/04_dashboard.png>]) [20 <../screenshots/05_memberships.png
 >]
 \openout2 = `chapter3.aux'.
 
@@ -2503,46 +2503,46 @@ Underfull \hbox (badness 2617) in paragraph at lines 6--6
 
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 19.
-[22
+[21
 
 
 
 ]
-<../screenshots/09_docker_compose.png, id=319, 639.89063pt x 247.67531pt>
+<../screenshots/09_docker_compose.png, id=315, 639.89063pt x 247.67531pt>
 File: ../screenshots/09_docker_compose.png Graphic file (type png)
 <use ../screenshots/09_docker_compose.png>
 Package pdftex.def Info: ../screenshots/09_docker_compose.png  used on input li
 ne 83.
 (pdftex.def)             Requested size: 450.69481pt x 174.44861pt.
- [23 <../screenshots/09_docker_compose.png>] [24] [25] [26]
-<../screenshots/10_tests.png, id=340, 558.58687pt x 145.29282pt>
+ [22 <../screenshots/09_docker_compose.png>] [23] [24] [25]
+<../screenshots/10_tests.png, id=336, 558.58687pt x 145.29282pt>
 File: ../screenshots/10_tests.png Graphic file (type png)
 <use ../screenshots/10_tests.png>
 Package pdftex.def Info: ../screenshots/10_tests.png  used on input line 231.
 (pdftex.def)             Requested size: 422.52057pt x 109.90489pt.
-) [27 <../screenshots/10_tests.png>]
+) [26 <../screenshots/10_tests.png>]
 \openout2 = `chapter4.aux'.
 
- (chapter4.tex) [28
+ (chapter4.tex) [27
 
 
 
 ]
 \openout2 = `conclusion.aux'.
 
- (conclusion.tex) [29
+ (conclusion.tex) [28
 
 
 
 ] (paper.bbl)
-[30
+[29
 
 
 ]
 \openout2 = `appendix.aux'.
 
  (appendix.tex
-<../screenshots/01_home.png, id=372, 1208.26407pt x 712.91344pt>
+<../screenshots/01_home.png, id=368, 1208.26407pt x 712.91344pt>
 File: ../screenshots/01_home.png Graphic file (type png)
 <use ../screenshots/01_home.png>
 Package pdftex.def Info: ../screenshots/01_home.png  used on input line 14.
@@ -2553,7 +2553,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 15.
 See the caption package documentation for explanation.
 
-<../screenshots/06_visits.png, id=373, 928.21782pt x 196.48407pt>
+<../screenshots/06_visits.png, id=369, 928.21782pt x 196.48407pt>
 File: ../screenshots/06_visits.png Graphic file (type png)
 <use ../screenshots/06_visits.png>
 Package pdftex.def Info: ../screenshots/06_visits.png  used on input line 23.
@@ -2563,7 +2563,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 24.
 See the caption package documentation for explanation.
 
-<../screenshots/07_notifications.png, id=374, 919.18407pt x 193.47281pt>
+<../screenshots/07_notifications.png, id=370, 919.18407pt x 193.47281pt>
 File: ../screenshots/07_notifications.png Graphic file (type png)
 <use ../screenshots/07_notifications.png>
 Package pdftex.def Info: ../screenshots/07_notifications.png  used on input lin
@@ -2574,11 +2574,11 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 33.
 See the caption package documentation for explanation.
 
-[31
+[30
 
  <../screenshots/01_home.png> <../screenshots/06_visits.png> <../screenshots/07
 _notifications.png>]
-<../screenshots/02_login.png, id=383, 394.47375pt x 364.36125pt>
+<../screenshots/02_login.png, id=378, 394.47375pt x 364.36125pt>
 File: ../screenshots/02_login.png Graphic file (type png)
 <use ../screenshots/02_login.png>
 Package pdftex.def Info: ../screenshots/02_login.png  used on input line 47.
@@ -2589,7 +2589,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 48.
 See the caption package documentation for explanation.
 
-<../screenshots/03_register.png, id=384, 410.2828pt x 654.19406pt>
+<../screenshots/03_register.png, id=379, 410.2828pt x 654.19406pt>
 File: ../screenshots/03_register.png Graphic file (type png)
 <use ../screenshots/03_register.png>
 Package pdftex.def Info: ../screenshots/03_register.png  used on input line 58.
@@ -2600,7 +2600,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 59.
 See the caption package documentation for explanation.
 
-<../screenshots/08_django_admin.png, id=385, 439.6425pt x 467.49657pt>
+<../screenshots/08_django_admin.png, id=380, 439.6425pt x 467.49657pt>
 File: ../screenshots/08_django_admin.png Graphic file (type png)
 <use ../screenshots/08_django_admin.png>
 Package pdftex.def Info: ../screenshots/08_django_admin.png  used on input line
@@ -2611,7 +2611,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 70.
 See the caption package documentation for explanation.
 
-) [32
+) [31
 
  <../screenshots/02_login.png> <../screenshots/03_register.png> <../screenshots
 /08_django_admin.png>]
@@ -2634,9 +2634,9 @@ Package rerunfilecheck Info: File `paper.out' has not changed.
 (rerunfilecheck)             Checksum: 68CD71C2D03C5E2E5D3C155B7F8D9ECE;8441.
  ) 
 Here is how much of TeX's memory you used:
- 25009 strings out of 467871
- 417157 string characters out of 5414505
- 869908 words of memory out of 5000000
+ 25008 strings out of 467871
+ 417150 string characters out of 5414505
+ 869882 words of memory out of 5000000
  53137 multiletter control sequences out of 15000+600000
  697936 words of font info for 205 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -2646,9 +2646,9 @@ Here is how much of TeX's memory you used:
 lh-t2a/dpi600\latt1440.pk><C:/Users/Administrator/AppData/Local/Programs/MiKTeX
 /fonts/type1/public/tempora/Tempora-Bold.pfb><C:/Users/Administrator/AppData/Lo
 cal/Programs/MiKTeX/fonts/type1/public/tempora/Tempora-Regular.pfb>
-Output written on paper.pdf (32 pages, 474665 bytes).
+Output written on paper.pdf (31 pages, 474127 bytes).
 PDF statistics:
- 522 PDF objects out of 1000 (max. 8388607)
- 101 named destinations out of 1000 (max. 500000)
+ 518 PDF objects out of 1000 (max. 8388607)
+ 100 named destinations out of 1000 (max. 500000)
  39204 words of extra memory for PDF output out of 42996 (max. 10000000)
 

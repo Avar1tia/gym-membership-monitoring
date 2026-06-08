@@ -14,6 +14,14 @@
     \renewcommand{\refname}{Список использованных источников}%
 }
 
+% Единое оформление крупных пунктов содержания с точками-лидерами.
+\makeatletter
+\renewcommand{\l@section}[2]{%
+    \vspace{0.2em}%
+    \@dottedtocline{1}{0pt}{0pt}{\bfseries #1}{\bfseries #2}%
+}
+\makeatother
+
 \begin{document}
 
 % Титульный лист
@@ -26,7 +34,11 @@
 \input{remarks}
 
 % Содержание
+\begingroup
+\setstretch{1.15}
+\setlength{\parskip}{0pt}
 \tableofcontents
+\endgroup
 
 % Введение
 \include{intro}

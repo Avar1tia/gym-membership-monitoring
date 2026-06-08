@@ -1,30 +1,30 @@
 \babel@toc {russian}{}\relax 
-\contentsline {section}{\MakeUppercase []{Введение}}{7}{section*.1}%
-\contentsline {section}{\MakeUppercase []{1 Анализ предметной области}}{8}{section*.2}%
-\contentsline {subsection}{\numberline {1.1}Обзор существующих программных продуктов для фитнес-клубов и учета абонементов}{8}{subsection.1.1}%
-\contentsline {subsection}{\numberline {1.2}Анализ программных инструментов разработки веб-приложений}{11}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}Формулировка цели и задач работы}{12}{subsection.1.3}%
-\contentsline {section}{\MakeUppercase []{2 Проектирование веб-приложения}}{14}{section*.4}%
-\contentsline {subsection}{\numberline {2.1}Анализ целевой аудитории}{14}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Описание функциональности приложения}{15}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Диаграмма вариантов использования}{17}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}User Story}{18}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Проектирование модели данных}{18}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Разработка макетов страниц}{20}{subsection.2.6}%
-\contentsline {section}{\MakeUppercase []{3 Разработка веб-приложения}}{22}{section*.10}%
-\contentsline {subsection}{\numberline {3.1}Разработка базовой структуры приложения и верстка шаблонов страниц}{22}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Реализация аутентификации пользователей}{24}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Реализация CRUD-интерфейса}{24}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Реализация системы мониторинга абонементов}{25}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Разработка системы учета посещений}{25}{subsection.3.5}%
-\contentsline {subsection}{\numberline {3.6}Реализация уведомлений об окончании абонемента}{26}{subsection.3.6}%
-\contentsline {subsection}{\numberline {3.7}Тестирование приложения}{26}{subsection.3.7}%
-\contentsline {section}{\MakeUppercase []{4 Оформление итогов работы}}{28}{section*.13}%
-\contentsline {subsection}{\numberline {4.1}Создание Git-репозитория с кодом проекта}{28}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Деплой приложения на хостинг}{28}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Оформление отчета о проделанной работе}{28}{subsection.4.3}%
-\contentsline {section}{\MakeUppercase []{Заключение}}{29}{section*.14}%
-\contentsline {section}{\MakeUppercase []{Список использованных источников}}{30}{section*.15}%
+\contentsline {section}{\MakeUppercase []{Введение}}{6}{section*.1}%
+\contentsline {section}{\MakeUppercase []{1 Анализ предметной области}}{7}{section*.2}%
+\contentsline {subsection}{\numberline {1.1}Обзор существующих программных продуктов для фитнес-клубов и учета абонементов}{7}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Анализ программных инструментов разработки веб-приложений}{10}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Формулировка цели и задач работы}{11}{subsection.1.3}%
+\contentsline {section}{\MakeUppercase []{2 Проектирование веб-приложения}}{13}{section*.4}%
+\contentsline {subsection}{\numberline {2.1}Анализ целевой аудитории}{13}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Описание функциональности приложения}{14}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Диаграмма вариантов использования}{16}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}User Story}{17}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Проектирование модели данных}{17}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Разработка макетов страниц}{19}{subsection.2.6}%
+\contentsline {section}{\MakeUppercase []{3 Разработка веб-приложения}}{21}{section*.10}%
+\contentsline {subsection}{\numberline {3.1}Разработка базовой структуры приложения и верстка шаблонов страниц}{21}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Реализация аутентификации пользователей}{23}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Реализация CRUD-интерфейса}{23}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Реализация системы мониторинга абонементов}{24}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Разработка системы учета посещений}{24}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Реализация уведомлений об окончании абонемента}{25}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Тестирование приложения}{25}{subsection.3.7}%
+\contentsline {section}{\MakeUppercase []{4 Оформление итогов работы}}{27}{section*.13}%
+\contentsline {subsection}{\numberline {4.1}Создание Git-репозитория с кодом проекта}{27}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Деплой приложения на хостинг}{27}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Оформление отчета о проделанной работе}{27}{subsection.4.3}%
+\contentsline {section}{\MakeUppercase []{Заключение}}{28}{section*.14}%
+\contentsline {section}{\MakeUppercase []{Список использованных источников}}{29}{section*.15}%
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
@@ -35,4 +35,4 @@
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
 \babel@toc {russian}{}\relax 
-\contentsline {section}{\MakeUppercase []{Приложение А}}{31}{section*.16}%
+\contentsline {section}{\MakeUppercase []{Приложение А}}{30}{section*.16}%
