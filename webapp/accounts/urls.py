@@ -18,4 +18,5 @@ urlpatterns = [
         name="logout",
     ),
     path("dashboard/", views.dashboard, name="dashboard"),
+    path("profile/edit/", views.profile_edit, name="profile_edit"),
 ]

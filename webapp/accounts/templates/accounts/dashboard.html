@@ -4,13 +4,35 @@
 
 {% block content %}
 <div class="page-header">
-    <div>
-        <p class="text-uppercase text-success fw-semibold small mb-2">Личный кабинет</p>
-        <h1>{{ user.get_full_name|default:user.username }}</h1>
-        <p class="text-secondary mb-1">{{ user.email|default:"Электронная почта не указана" }}</p>
-        <span class="badge text-bg-dark">{{ profile.get_role_display }}</span>
+    <div class="profile-heading">
+        {% if profile.avatar %}
+            <img class="profile-avatar" src="{{ profile.avatar.url }}"
+                 alt="Аватар пользователя {{ user.get_full_name|default:user.username }}">
+        {% else %}
+            <div class="profile-avatar profile-avatar-placeholder" aria-hidden="true">
+                {% if user.first_name or user.last_name %}
+                    {{ user.first_name|first }}{{ user.last_name|first }}
+                {% else %}
+                    {{ user.username|first|upper }}
+                {% endif %}
+            </div>
+        {% endif %}
+        <div>
+            <p class="text-uppercase text-success fw-semibold small mb-2">Личный кабинет</p>
+            <h1>{{ user.get_full_name|default:user.username }}</h1>
+            <p class="text-secondary mb-1">{{ user.email|default:"Электронная почта не указана" }}</p>
+            <span class="badge text-bg-dark">{{ profile.get_role_display }}</span>
+        </div>
     </div>
-    <a class="btn btn-outline-dark" href="{% url 'memberships:list' %}">Все абонементы</a>
+    <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-outline-dark" href="{% url 'profile_edit' %}">
+            <i class="bi bi-person-gear" aria-hidden="true"></i>
+            Редактировать профиль
+        </a>
+        <a class="btn btn-outline-dark" href="{% url 'memberships:list' %}">
+            Все абонементы
+        </a>
+    </div>
 </div>
 
 <div class="row g-3 mt-2">

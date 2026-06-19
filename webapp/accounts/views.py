@@ -9,7 +9,7 @@ from memberships.services import refresh_user_memberships
 from notifications.models import Notification
 from visits.models import Visit
 
-from .forms import RegistrationForm
+from .forms import ProfileEditForm, RegistrationForm
 
 
 def home(request):
@@ -58,3 +58,27 @@ def dashboard(request):
         "profile": request.user.profile,
     }
     return render(request, "accounts/dashboard.html", context)
+
+
+@login_required
+def profile_edit(request):
+    profile = request.user.profile
+    if request.method == "POST":
+        form = ProfileEditForm(
+            request.POST,
+            request.FILES,
+            instance=profile,
+            user=request.user,
+        )
+        if form.is_valid():
+            form.save()
+            messages.success(request, "Профиль успешно обновлен.")
+            return redirect("dashboard")
+        messages.error(
+            request,
+            "Не удалось обновить профиль. Проверьте введенные данные и файл.",
+        )
+    else:
+        form = ProfileEditForm(instance=profile, user=request.user)
+
+    return render(request, "accounts/profile_edit.html", {"form": form})

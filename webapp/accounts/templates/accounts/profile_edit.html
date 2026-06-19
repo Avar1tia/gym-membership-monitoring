@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block title %}Редактирование профиля — Gym Monitor{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <div>
+        <p class="text-uppercase text-success fw-semibold small mb-2">Личный кабинет</p>
+        <h1>Редактирование профиля</h1>
+        <p class="text-secondary mb-0">Обновите контактные данные и изображение профиля.</p>
+    </div>
+    <a class="btn btn-outline-dark" href="{% url 'dashboard' %}">
+        <i class="bi bi-arrow-left" aria-hidden="true"></i>
+        Назад
+    </a>
+</div>
+
+<section class="card content-panel form-panel mt-4">
+    <form method="post" enctype="multipart/form-data" novalidate>
+        {% csrf_token %}
+
+        {% if form.non_field_errors %}
+            <div class="alert alert-danger">{{ form.non_field_errors }}</div>
+        {% endif %}
+
+        <div class="row g-3">
+            {% for field in form %}
+                <div class="{% if field.name == 'first_name' or field.name == 'last_name' %}col-md-6{% else %}col-12{% endif %}">
+                    <label class="form-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+                    {% if field.name == "avatar" and user.profile.avatar %}
+                        <div class="current-avatar mb-3">
+                            <img class="profile-avatar profile-avatar-sm"
+                                 src="{{ user.profile.avatar.url }}"
+                                 alt="Текущее изображение профиля">
+                            <span class="text-secondary small">Текущее изображение</span>
+                        </div>
+                    {% endif %}
+                    {{ field }}
+                    {% if field.name == "avatar" %}
+                        <div class="form-text">JPEG, PNG, WebP или GIF, не более 5 МБ.</div>
+                    {% elif field.help_text %}
+                        <div class="form-text">{{ field.help_text }}</div>
+                    {% endif %}
+                    {% for error in field.errors %}
+                        <div class="invalid-feedback d-block">{{ error }}</div>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+        </div>
+
+        <div class="d-flex gap-2 mt-4">
+            <button class="btn btn-success" type="submit">
+                <i class="bi bi-check-lg" aria-hidden="true"></i>
+                Сохранить
+            </button>
+            <a class="btn btn-outline-secondary" href="{% url 'dashboard' %}">Отмена</a>
+        </div>
+    </form>
+</section>
+{% endblock %}

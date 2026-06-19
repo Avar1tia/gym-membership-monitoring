@@ -11,6 +11,8 @@ services:
       DEBUG: "True"
       DATABASE_URL: postgresql://gym_user:gym_password@db:5432/gym_monitoring
       ALLOWED_HOSTS: 127.0.0.1,localhost,0.0.0.0
+    volumes:
+      - media_data:/app/media
 
   db:
     image: postgres:16
@@ -30,3 +32,4 @@ services:
 
 volumes:
   postgres_data:
+  media_data:

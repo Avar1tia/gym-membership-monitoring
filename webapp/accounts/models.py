@@ -21,6 +21,12 @@ class Profile(models.Model):
         default=Role.CLIENT,
     )
     phone = models.CharField("Телефон", max_length=30, blank=True)
+    avatar = models.ImageField(
+        "Аватар",
+        upload_to="avatars/",
+        blank=True,
+        null=True,
+    )
     created_at = models.DateTimeField("Дата создания", auto_now_add=True)
 
     class Meta:
