@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.7)  8 JUN 2026 10:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.7)  22 JUN 2026 11:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -2222,28 +2222,28 @@ pora.enc}])
 <task.pdf, id=118, 597.50829pt x 845.0471pt>
 File: task.pdf Graphic file (type pdf)
 <use task.pdf>
-Package pdftex.def Info: task.pdf  used on input line 31.
+Package pdftex.def Info: task.pdf  used on input line 35.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
 <task.pdf, id=120, page=1, 597.50829pt x 845.0471pt>
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 31.
+Package pdftex.def Info: task.pdf , page1 used on input line 35.
 (pdftex.def)             Requested size: 597.50682pt x 845.04504pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 31.
+Package pdftex.def Info: task.pdf , page1 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 31.
+Package pdftex.def Info: task.pdf , page1 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 31.
+Package pdftex.def Info: task.pdf , page1 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 1>
-Package pdftex.def Info: task.pdf , page1 used on input line 31.
+Package pdftex.def Info: task.pdf , page1 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
  [2
 
@@ -2253,15 +2253,15 @@ Package pdftex.def Info: task.pdf , page1 used on input line 31.
 <task.pdf, id=138, page=2, 597.50829pt x 845.0471pt>
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 2>
-Package pdftex.def Info: task.pdf , page2 used on input line 31.
+Package pdftex.def Info: task.pdf , page2 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 2>
-Package pdftex.def Info: task.pdf , page2 used on input line 31.
+Package pdftex.def Info: task.pdf , page2 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
 File: task.pdf Graphic file (type pdf)
 <use task.pdf, page 2>
-Package pdftex.def Info: task.pdf , page2 used on input line 31.
+Package pdftex.def Info: task.pdf , page2 used on input line 35.
 (pdftex.def)             Requested size: 597.53416pt x 845.08372pt.
  [3
 
@@ -2283,11 +2283,6 @@ Package pdftex.def Info: task.pdf , page2 used on input line 31.
 \openout2 = `chapter1.aux'.
 
  (chapter1.tex
-Underfull \hbox (badness 10000) in paragraph at lines 6--6
-|[]\T2A/Tempora-TLF/b/n/14.4 (+20) Обзор су-ще-ству-ю-щих про-грамм-ных про-дук
--тов для
- []
-
 LaTeX Font Info:    Trying to load font information for TS1+Tempora-TLF on inpu
 t line 29.
 
@@ -2306,133 +2301,7 @@ LaTeX Font Info:    Font shape `TS1/Tempora-TLF/m/n' will be
 mp_ac5xuc.enc}] [8]
 LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
 (Font)              scaled to size 10.0pt on input line 89.
-
-Underfull \hbox (badness 5431) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Клиентская ба-за
- []
-
-
-Underfull \hbox (badness 3088) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Клиентская ба-за,
- []
-
-
-Underfull \hbox (badness 2941) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Учетная си-сте-ма
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) со встро-ен-ной
- []
-
-
-Underfull \hbox (badness 1072) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Продажа, про-дле-
- []
-
-
-Underfull \hbox (badness 1019) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Абонементы, сер-
- []
-
-
-Underfull \hbox (badness 1783) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) сро-ки и остат-ки
- []
-
-
-Underfull \hbox (badness 1769) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) и ин-те-гра-ция со
- []
-
-
-Underfull \hbox (badness 1052) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) те, брас-ле-ту или
- []
-
-
-Underfull \hbox (badness 2961) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) История ви-зи-тов
- []
-
-
-Underfull \hbox (badness 5847) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Клиентский пор-
- []
-
-
-Underfull \hbox (badness 1067) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) тал и мо-биль-ное
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Напоминания и
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) кли-ент-ские уве-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Push, WhatsApp,
- []
-
-
-Underfull \hbox (badness 7362) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Сложность внед-ре-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Средняя: об-лач-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) ный сер-вис с
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) на-строй-кой про-
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Пригодность для
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Подходит при
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) необ-хо-ди-мо-сти
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-[]|\T2A/Tempora-TLF/m/n/10 (+20) Подходит при
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 140--140
-\T2A/Tempora-TLF/m/n/10 (+20) необ-хо-ди-мо-сти
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 152--152
-|[]\T2A/Tempora-TLF/b/n/14.4 (+20) Анализ про-грамм-ных ин-стру-мен-тов раз-ра-
-бот-ки
- []
-
-[9] [10] [11]) [12]
+ [9] [10] [11]) [12]
 \openout2 = `chapter2.aux'.
 
  (chapter2.tex
@@ -2455,94 +2324,98 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
  [14] [15]
-<images/use_case_diagram.png, id=246, 1806.75pt x 1124.2pt>
-File: images/use_case_diagram.png Graphic file (type png)
-<use images/use_case_diagram.png>
-Package pdftex.def Info: images/use_case_diagram.png  used on input line 146.
-(pdftex.def)             Requested size: 413.13632pt x 257.05103pt.
- [16 <./images/use_case_diagram.png (PNG copy)>] [17]
+<images/diagrams/use_case_diagram.png, id=246, 2609.75pt x 1756.5625pt>
+File: images/diagrams/use_case_diagram.png Graphic file (type png)
+<use images/diagrams/use_case_diagram.png>
+Package pdftex.def Info: images/diagrams/use_case_diagram.png  used on input li
+ne 149.
+(pdftex.def)             Requested size: 469.47049pt x 315.97998pt.
+ [16] [17 <./images/diagrams/use_case_diagram.png (PNG copy)>]
 LaTeX Font Info:    Font shape `T2A/Tempora-TLF/m/n' will be
-(Font)              scaled to size 10.5pt on input line 212.
+(Font)              scaled to size 10.5pt on input line 216.
+<images/diagrams/er_diagram.png, id=258, 2810.5pt x 1756.5625pt>
+File: images/diagrams/er_diagram.png Graphic file (type png)
+<use images/diagrams/er_diagram.png>
+Package pdftex.def Info: images/diagrams/er_diagram.png  used on input line 254
+.
+(pdftex.def)             Requested size: 469.47049pt x 293.4119pt.
 
-Underfull \hbox (badness 7595) in paragraph at lines 242--242
-[]|\T2A/Tempora-TLF/m/n/10.5 (+20) username, first_name, last_name,
- []
-
-
-Underfull \hbox (badness 1939) in paragraph at lines 242--242
-[]|\T2A/Tempora-TLF/m/n/10.5 (+20) user, membership_type, start_date,
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 242--242
-[]|\T2A/Tempora-TLF/m/n/10.5 (+20) user, membership, visit_time,
- []
-
-[18]
-<../screenshots/04_dashboard.png, id=266, 920.68968pt x 397.485pt>
+[18] [19 <./images/diagrams/er_diagram.png (PNG copy)>]
+<../screenshots/04_dashboard.png, id=277, 920.68968pt x 397.485pt>
 File: ../screenshots/04_dashboard.png Graphic file (type png)
 <use ../screenshots/04_dashboard.png>
-Package pdftex.def Info: ../screenshots/04_dashboard.png  used on input line 28
-1.
+Package pdftex.def Info: ../screenshots/04_dashboard.png  used on input line 29
+5.
 (pdftex.def)             Requested size: 469.47049pt x 202.68434pt.
-<../screenshots/05_memberships.png, id=269, 916.92563pt x 274.77657pt>
+<../screenshots/05_memberships.png, id=280, 916.92563pt x 274.77657pt>
 File: ../screenshots/05_memberships.png Graphic file (type png)
 <use ../screenshots/05_memberships.png>
 Package pdftex.def Info: ../screenshots/05_memberships.png  used on input line 
-293.
+307.
 (pdftex.def)             Requested size: 469.47049pt x 140.68762pt.
- [19 <../screenshots/04_dashboard.png>]) [20 <../screenshots/05_memberships.png
->]
+ [20 <../screenshots/04_dashboard.png> <../screenshots/05_memberships.png>]) [2
+1]
 \openout2 = `chapter3.aux'.
 
  (chapter3.tex
-Underfull \hbox (badness 2617) in paragraph at lines 6--6
-|[]\T2A/Tempora-TLF/b/n/14.4 (+20) Разработка ба-зо-вой струк-ту-ры при-ло-же-н
-ия и верст-ка
- []
-
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
 nput line 19.
-[21
+
+[22
 
 
 
-]
-<../screenshots/09_docker_compose.png, id=315, 639.89063pt x 247.67531pt>
+] [23] [24]
+<images/diagrams/visit_registration_activity.png, id=331, 1806.75pt x 2288.55pt
+>
+File: images/diagrams/visit_registration_activity.png Graphic file (type png)
+<use images/diagrams/visit_registration_activity.png>
+Package pdftex.def Info: images/diagrams/visit_registration_activity.png  used 
+on input line 179.
+(pdftex.def)             Requested size: 399.05278pt x 505.47302pt.
+
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 180.
+See the caption package documentation for explanation.
+
+[25]
+<../screenshots/09_docker_compose.png, id=338, 639.89063pt x 247.67531pt>
 File: ../screenshots/09_docker_compose.png Graphic file (type png)
 <use ../screenshots/09_docker_compose.png>
 Package pdftex.def Info: ../screenshots/09_docker_compose.png  used on input li
-ne 83.
+ne 195.
 (pdftex.def)             Requested size: 450.69481pt x 174.44861pt.
- [22 <../screenshots/09_docker_compose.png>] [23] [24] [25]
-<../screenshots/10_tests.png, id=336, 558.58687pt x 145.29282pt>
+ [26 <./images/diagrams/visit_registration_activity.png>] [27 <../screenshots/0
+9_docker_compose.png>]
+<../screenshots/10_tests.png, id=351, 558.58687pt x 145.29282pt>
 File: ../screenshots/10_tests.png Graphic file (type png)
 <use ../screenshots/10_tests.png>
-Package pdftex.def Info: ../screenshots/10_tests.png  used on input line 231.
+Package pdftex.def Info: ../screenshots/10_tests.png  used on input line 248.
 (pdftex.def)             Requested size: 422.52057pt x 109.90489pt.
-) [26 <../screenshots/10_tests.png>]
+) [28 <../screenshots/10_tests.png>]
 \openout2 = `chapter4.aux'.
 
- (chapter4.tex) [27
+ (chapter4.tex)
+[29
 
 
 
 ]
 \openout2 = `conclusion.aux'.
 
- (conclusion.tex) [28
+ (conclusion.tex) [30
 
 
 
-] (paper.bbl)
-[29
+] (paper.bbl) [31
 
 
 ]
 \openout2 = `appendix.aux'.
 
  (appendix.tex
-<../screenshots/01_home.png, id=368, 1208.26407pt x 712.91344pt>
+<../screenshots/01_home.png, id=385, 1208.26407pt x 712.91344pt>
 File: ../screenshots/01_home.png Graphic file (type png)
 <use ../screenshots/01_home.png>
 Package pdftex.def Info: ../screenshots/01_home.png  used on input line 14.
@@ -2553,7 +2426,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 15.
 See the caption package documentation for explanation.
 
-<../screenshots/06_visits.png, id=369, 928.21782pt x 196.48407pt>
+<../screenshots/06_visits.png, id=386, 928.21782pt x 196.48407pt>
 File: ../screenshots/06_visits.png Graphic file (type png)
 <use ../screenshots/06_visits.png>
 Package pdftex.def Info: ../screenshots/06_visits.png  used on input line 23.
@@ -2563,7 +2436,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 24.
 See the caption package documentation for explanation.
 
-<../screenshots/07_notifications.png, id=370, 919.18407pt x 193.47281pt>
+<../screenshots/07_notifications.png, id=387, 919.18407pt x 193.47281pt>
 File: ../screenshots/07_notifications.png Graphic file (type png)
 <use ../screenshots/07_notifications.png>
 Package pdftex.def Info: ../screenshots/07_notifications.png  used on input lin
@@ -2574,11 +2447,11 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 33.
 See the caption package documentation for explanation.
 
-[30
+[32
 
  <../screenshots/01_home.png> <../screenshots/06_visits.png> <../screenshots/07
 _notifications.png>]
-<../screenshots/02_login.png, id=378, 394.47375pt x 364.36125pt>
+<../screenshots/02_login.png, id=395, 394.47375pt x 364.36125pt>
 File: ../screenshots/02_login.png Graphic file (type png)
 <use ../screenshots/02_login.png>
 Package pdftex.def Info: ../screenshots/02_login.png  used on input line 47.
@@ -2589,7 +2462,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 48.
 See the caption package documentation for explanation.
 
-<../screenshots/03_register.png, id=379, 410.2828pt x 654.19406pt>
+<../screenshots/03_register.png, id=396, 410.2828pt x 654.19406pt>
 File: ../screenshots/03_register.png Graphic file (type png)
 <use ../screenshots/03_register.png>
 Package pdftex.def Info: ../screenshots/03_register.png  used on input line 58.
@@ -2600,7 +2473,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 59.
 See the caption package documentation for explanation.
 
-<../screenshots/08_django_admin.png, id=380, 439.6425pt x 467.49657pt>
+<../screenshots/08_django_admin.png, id=397, 439.6425pt x 467.49657pt>
 File: ../screenshots/08_django_admin.png Graphic file (type png)
 <use ../screenshots/08_django_admin.png>
 Package pdftex.def Info: ../screenshots/08_django_admin.png  used on input line
@@ -2611,7 +2484,7 @@ Package caption Warning: The option `hypcap=true' will be ignored for this
 (caption)                particular \caption on input line 70.
 See the caption package documentation for explanation.
 
-) [31
+) [33
 
  <../screenshots/02_login.png> <../screenshots/03_register.png> <../screenshots
 /08_django_admin.png>]
@@ -2631,13 +2504,13 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 0.5pt have occurred.
 
 Package rerunfilecheck Info: File `paper.out' has not changed.
-(rerunfilecheck)             Checksum: 68CD71C2D03C5E2E5D3C155B7F8D9ECE;8441.
+(rerunfilecheck)             Checksum: 9295083C478795CAE6406B218552E575;8441.
  ) 
 Here is how much of TeX's memory you used:
- 25008 strings out of 467871
- 417150 string characters out of 5414505
- 869882 words of memory out of 5000000
- 53137 multiletter control sequences out of 15000+600000
+ 25030 strings out of 467871
+ 417941 string characters out of 5414505
+ 870076 words of memory out of 5000000
+ 53155 multiletter control sequences out of 15000+600000
  697936 words of font info for 205 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  90i,17n,131p,1004b,2277s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -2646,9 +2519,9 @@ Here is how much of TeX's memory you used:
 lh-t2a/dpi600\latt1440.pk><C:/Users/Administrator/AppData/Local/Programs/MiKTeX
 /fonts/type1/public/tempora/Tempora-Bold.pfb><C:/Users/Administrator/AppData/Lo
 cal/Programs/MiKTeX/fonts/type1/public/tempora/Tempora-Regular.pfb>
-Output written on paper.pdf (31 pages, 474127 bytes).
+Output written on paper.pdf (33 pages, 1302868 bytes).
 PDF statistics:
- 518 PDF objects out of 1000 (max. 8388607)
- 100 named destinations out of 1000 (max. 500000)
- 39204 words of extra memory for PDF output out of 42996 (max. 10000000)
+ 535 PDF objects out of 1000 (max. 8388607)
+ 104 named destinations out of 1000 (max. 500000)
+ 39214 words of extra memory for PDF output out of 42996 (max. 10000000)
 

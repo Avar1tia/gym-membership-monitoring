@@ -78,13 +78,6 @@ Docker Compose описывает два сервиса:
 \texttt{docker compose up --build}. Результат запуска контейнеров
 представлен на рисунке~\ref{fig:docker_compose}.
 
-\begin{figure}[ht!]
-    \centering
-    \includegraphics[width=0.96\textwidth]{../screenshots/09_docker_compose.png}
-    \caption{Запуск Django и PostgreSQL с помощью Docker Compose}
-    \label{fig:docker_compose}
-\end{figure}
-
 \subsection{Реализация аутентификации пользователей}
 
 Регистрация реализована собственной формой на основе стандартных средств
@@ -179,6 +172,30 @@ Django, благодаря чему используются стандартн�
 При удалении остаток увеличивается на единицу. Если срок абонемента еще
 не истек, ранее завершенный из-за нулевого лимита абонемент снова становится
 активным. Клиенту доступна история только собственных визитов.
+
+\begin{center}
+  \begin{minipage}{\textwidth}
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/diagrams/visit_registration_activity.png}
+    \captionof{figure}{Алгоритм регистрации посещения}
+    \label{fig:visit_sequence}
+  \end{minipage}
+\end{center}
+
+Блок-схема алгоритма на рисунке~\ref{fig:visit_sequence} показывает, что
+регистрация посещения не сводится к созданию записи \texttt{Visit}.
+Перед сохранением выполняются проверки действительности абонемента,
+после чего изменяется остаток посещений и при необходимости обновляется
+статус абонемента. В фактической реализации администратор выбирает клиента
+и время визита, а подходящий абонемент сервис \texttt{register\_visit}
+находит автоматически с блокировкой \texttt{select\_for\_update}.
+
+\begin{figure}[ht!]
+    \centering
+    \includegraphics[width=0.96\textwidth]{../screenshots/09_docker_compose.png}
+    \caption{Запуск Django и PostgreSQL с помощью Docker Compose}
+    \label{fig:docker_compose}
+\end{figure}
 
 \subsection{Реализация уведомлений об окончании абонемента}
 

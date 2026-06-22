@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2280" viewBox="0 0 1800 2280">
+  <defs>
+    <style>
+      .title { font: 700 42px Arial, sans-serif; fill: #172033; text-anchor: middle; }
+      .text { font: 32px Arial, sans-serif; fill: #172033; text-anchor: middle; }
+      .small { font: 28px Arial, sans-serif; fill: #172033; text-anchor: middle; }
+      .label { font: 700 28px Arial, sans-serif; fill: #334155; text-anchor: middle; }
+      .process { fill: #f8fafc; stroke: #334155; stroke-width: 4; rx: 20; }
+      .action { fill: #e8f1fb; stroke: #2563a6; stroke-width: 4; rx: 20; }
+      .decision { fill: #fff7dd; stroke: #b7791f; stroke-width: 4; }
+      .success { fill: #e9f7ef; stroke: #27804d; stroke-width: 4; rx: 20; }
+      .error { fill: #fcebea; stroke: #b83a3a; stroke-width: 4; rx: 20; }
+      .terminal { fill: #334155; stroke: #172033; stroke-width: 4; }
+      .terminalText { font: 700 32px Arial, sans-serif; fill: white; text-anchor: middle; }
+      .line { fill: none; stroke: #475569; stroke-width: 4; marker-end: url(#arrow); }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1800" height="2280" fill="white"/>
+  <text x="900" y="62" class="title">Алгоритм регистрации посещения</text>
+
+  <ellipse cx="720" cy="125" rx="155" ry="52" class="terminal"/>
+  <text x="720" y="136" class="terminalText">Начало</text>
+
+  <rect x="410" y="215" width="620" height="105" class="action"/>
+  <text x="720" y="258" class="text">
+    <tspan x="720" dy="0">Администратор отправляет форму</tspan>
+    <tspan x="720" dy="40">регистрации посещения</tspan>
+  </text>
+
+  <polygon points="720,365 1020,465 720,565 420,465" class="decision"/>
+  <text x="720" y="455" class="text">
+    <tspan x="720" dy="0">Пользователь</tspan>
+    <tspan x="720" dy="40">аутентифицирован?</tspan>
+  </text>
+
+  <polygon points="720,610 1020,710 720,810 420,710" class="decision"/>
+  <text x="720" y="700" class="text">
+    <tspan x="720" dy="0">Роль admin</tspan>
+    <tspan x="720" dy="40">или is_staff?</tspan>
+  </text>
+
+  <polygon points="720,855 1020,955 720,1055 420,955" class="decision"/>
+  <text x="720" y="945" class="text">
+    <tspan x="720" dy="0">Форма VisitForm</tspan>
+    <tspan x="720" dy="40">валидна?</tspan>
+  </text>
+
+  <rect x="350" y="1100" width="740" height="160" class="process"/>
+  <text x="720" y="1143" class="text">
+    <tspan x="720" dy="0">Найти активный абонемент клиента:</tspan>
+    <tspan x="720" dy="40">дата визита входит в период действия;</tspan>
+    <tspan x="720" dy="40">visits_left &gt; 0</tspan>
+  </text>
+
+  <polygon points="720,1305 1020,1405 720,1505 420,1405" class="decision"/>
+  <text x="720" y="1395" class="text">
+    <tspan x="720" dy="0">Подходящий абонемент</tspan>
+    <tspan x="720" dy="40">найден?</tspan>
+  </text>
+
+  <rect x="385" y="1550" width="670" height="105" class="action"/>
+  <text x="720" y="1593" class="text">
+    <tspan x="720" dy="0">Создать Visit и уменьшить</tspan>
+    <tspan x="720" dy="40">visits_left на 1</tspan>
+  </text>
+
+  <polygon points="720,1700 1000,1785 720,1870 440,1785" class="decision"/>
+  <text x="720" y="1776" class="text">
+    <tspan x="720" dy="0">visits_left == 0?</tspan>
+  </text>
+
+  <rect x="1120" y="1728" width="555" height="110" class="action"/>
+  <text x="1398" y="1771" class="small">
+    <tspan x="1398" dy="0">Установить Membership.status</tspan>
+    <tspan x="1398" dy="38">= expired</tspan>
+  </text>
+
+  <rect x="385" y="1915" width="670" height="105" class="process"/>
+  <text x="720" y="1958" class="text">
+    <tspan x="720" dy="0">Проверить условия уведомлений</tspan>
+    <tspan x="720" dy="40">и создать Notification при необходимости</tspan>
+  </text>
+
+  <rect x="385" y="2055" width="670" height="90" class="success"/>
+  <text x="720" y="2110" class="text">Вывести сообщение об успехе</text>
+
+  <rect x="1190" y="410" width="485" height="110" class="error"/>
+  <text x="1433" y="453" class="small">
+    <tspan x="1433" dy="0">Перенаправить</tspan>
+    <tspan x="1433" dy="38">на страницу входа</tspan>
+  </text>
+
+  <rect x="1190" y="655" width="485" height="110" class="error"/>
+  <text x="1433" y="698" class="small">
+    <tspan x="1433" dy="0">Вернуть 403 или сообщение</tspan>
+    <tspan x="1433" dy="38">об отсутствии прав</tspan>
+  </text>
+
+  <rect x="1190" y="900" width="485" height="110" class="error"/>
+  <text x="1433" y="943" class="small">
+    <tspan x="1433" dy="0">Показать ошибки</tspan>
+    <tspan x="1433" dy="38">валидации формы</tspan>
+  </text>
+
+  <rect x="1190" y="1350" width="485" height="110" class="error"/>
+  <text x="1433" y="1393" class="small">
+    <tspan x="1433" dy="0">Вывести сообщение:</tspan>
+    <tspan x="1433" dy="38">абонемент не найден</tspan>
+  </text>
+
+  <ellipse cx="1433" cy="1565" rx="150" ry="50" class="terminal"/>
+  <text x="1433" y="1576" class="terminalText">Конец</text>
+
+  <ellipse cx="720" cy="2220" rx="150" ry="50" class="terminal"/>
+  <text x="720" y="2231" class="terminalText">Конец</text>
+
+  <path d="M720 177 L720 215" class="line"/>
+  <path d="M720 320 L720 365" class="line"/>
+  <path d="M720 565 L720 610" class="line"/>
+  <path d="M720 810 L720 855" class="line"/>
+  <path d="M720 1055 L720 1100" class="line"/>
+  <path d="M720 1260 L720 1305" class="line"/>
+  <path d="M720 1505 L720 1550" class="line"/>
+  <path d="M720 1655 L720 1700" class="line"/>
+  <path d="M720 1870 L720 1915" class="line"/>
+  <path d="M720 2020 L720 2055" class="line"/>
+  <path d="M720 2145 L720 2170" class="line"/>
+
+  <path d="M1020 465 L1190 465" class="line"/>
+  <path d="M1020 710 L1190 710" class="line"/>
+  <path d="M1020 955 L1190 955" class="line"/>
+  <path d="M1020 1405 L1190 1405" class="line"/>
+  <path d="M1675 465 L1740 465 L1740 1565 L1583 1565" class="line"/>
+  <path d="M1675 710 L1715 710 L1715 1565 L1583 1565" class="line"/>
+  <path d="M1675 955 L1690 955 L1690 1565 L1583 1565" class="line"/>
+  <path d="M1675 1405 L1675 1565 L1583 1565" class="line"/>
+  <path d="M1000 1785 L1120 1785" class="line"/>
+  <path d="M1398 1838 L1398 1885 L1065 1885 L1065 1968 L1055 1968" class="line"/>
+
+  <text x="770" y="590" class="label">Да</text>
+  <text x="770" y="835" class="label">Да</text>
+  <text x="770" y="1080" class="label">Да</text>
+  <text x="770" y="1530" class="label">Да</text>
+  <text x="1070" y="445" class="label">Нет</text>
+  <text x="1070" y="690" class="label">Нет</text>
+  <text x="1070" y="935" class="label">Нет</text>
+  <text x="1070" y="1385" class="label">Нет</text>
+  <text x="1045" y="1765" class="label">Да</text>
+  <text x="770" y="1900" class="label">Нет</text>
+</svg>
