@@ -224,3 +224,43 @@ pip install -r requirements.txt && python manage.py collectstatic --noinput && p
 ```bash
 gunicorn config.wsgi:application
 ```
+
+## Deployment on Render
+
+The Django entry point is located in the `webapp` directory:
+
+- `manage.py`: `webapp/manage.py`;
+- WSGI module: `config.wsgi:application`;
+- dependencies: `webapp/requirements.txt`.
+
+Render setup:
+
+1. Create a PostgreSQL database on Render.
+2. Create a Web Service from the GitHub repository:
+   `https://github.com/Avar1tia/gym-membership-monitoring`.
+3. Use the repository root as the service root directory.
+4. Set the Build Command:
+
+```bash
+./build.sh
+```
+
+5. Set the Start Command:
+
+```bash
+cd webapp && gunicorn config.wsgi:application
+```
+
+Environment variables:
+
+```env
+SECRET_KEY=replace-with-a-long-random-production-secret-key
+DEBUG=False
+DATABASE_URL=postgresql://...
+ALLOWED_HOSTS=your-service-name.onrender.com
+CSRF_TRUSTED_ORIGINS=https://your-service-name.onrender.com
+```
+
+`DATABASE_URL` should be copied from the Render PostgreSQL database connection
+settings. The build script installs dependencies, collects static files and
+applies migrations automatically.
