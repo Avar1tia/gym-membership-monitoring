@@ -18,4 +18,4 @@
 ## Деплой
 
 Развернутая версия приложения доступна по ссылке:
-
+gym-membership-monitoring-production.up.railway.app
